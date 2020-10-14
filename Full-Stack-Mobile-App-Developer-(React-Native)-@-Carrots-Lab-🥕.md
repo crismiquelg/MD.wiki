@@ -1,3 +1,5 @@
+![Carrots Lab](https://media-exp1.licdn.com/dms/image/C560BAQGl7bh0wSWCpQ/company-logo_200_200/0?e=1610582400&v=beta&t=IOgL3qhfePGeh8EVL-7I3eQsSxAAutusSp_fFFvDOgM)
+
 **¿Quieres ser parte del laboratorio de apps más innovador de España?** Únete a la familia  Carrots. 
 
 Carrots Lab es una start up con sede en Barcelona centrada en el desarrollo y promoción de  aplicaciones móviles. Tenemos muchas ganas y nuestra ambición no tiene fin. Nos marcamos  grandes retos y buscamos personas que nos ayuden a convertirnos en el desarrollador  número uno del mundo. 
