@@ -9,7 +9,7 @@ Carrots Lab es una start up con sede en Barcelona centrada en el desarrollo y pr
 * Implementar mejoras a las aplicaciones ya existentes. 
 * Participar en el proceso de selección de nuevos perfiles técnicos. 
 
-##Perfil buscado: 
+## Perfil buscado: 
 * Experiencia mínima de 1-2 años con React Native (ideal contar con algún proyecto pu blicado en Google Play o App Store). 
 * Experiencia mínima de 1-2 años en Frontend. 
 * Abierto a aprender nuevos lenguajes como Flutter u otras tecnologías híbridas. 
