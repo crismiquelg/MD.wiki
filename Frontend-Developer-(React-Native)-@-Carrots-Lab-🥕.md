@@ -5,7 +5,8 @@
 Carrots Lab es una start up con sede en Barcelona centrada en el desarrollo y promoción de  aplicaciones móviles. Tenemos muchas ganas y nuestra ambición no tiene fin. Nos marcamos  grandes retos y buscamos personas que nos ayuden a convertirnos en el desarrollador  número uno del mundo.
  
 ## Descripción de la oferta: 
-* Desarrollo constante de nuevas aplicaciones propias de la compañía para IOS y Android. • Mantenimiento de aplicaciones en funcionamiento. 
+* Desarrollo constante de nuevas aplicaciones propias de la compañía para IOS y Android. 
+* Mantenimiento de aplicaciones en funcionamiento. 
 * Implementar mejoras a las aplicaciones ya existentes. 
 * Participar en el proceso de selección de nuevos perfiles técnicos. 
 
@@ -27,4 +28,8 @@ Carrots Lab es una start up con sede en Barcelona centrada en el desarrollo y pr
 * Oferta salarial: 20.000 – 25.000€ 
 * Oficinas en Barcelona ([OneCoWork Port Vell](https://www.onecowork.com/en/locations/marina-port-vell)) con vistas al mar, ambiente internacional, gimnasio y a 2 minutos de la playa de la Barceloneta. 
 * Modalidad de trabajo flexible. 
-* Bebidas gratuitas, acceso a eventos privados y descuentos promocionales. Cualquier interesado, enviar **CV actualizado** al siguiente correo: **[ariviere@carrotslab.com](mailto:ariviere@carrotslab.com)**
+* Bebidas gratuitas, acceso a eventos privados y descuentos promocionales. 
+
+## Contacto
+
+Cualquier interesado, enviar **CV actualizado** al siguiente correo: **[ariviere@carrotslab.com](mailto:ariviere@carrotslab.com)**
