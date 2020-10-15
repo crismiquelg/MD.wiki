@@ -15,13 +15,15 @@ Carrots Lab es una start up con sede en Barcelona centrada en el desarrollo y pr
 
 * Experiencia mínima de 1-2 años en Backend. Ideal PHP-Laravel. También valorable Node JS, Java o Swift. 
 * Experiencia mínima de 1-2 años con React Native (ideal contar con algún proyecto pu blicado en Google Play o App Store). 
-* Puntos extra: tener experiencia en con lenguajes nativos IOS o Android. • Abierto a aprender nuevos lenguajes como Flutter u otras tecnologías híbridas. • Muy valorable tener experiencia en Flutter. 
+* Puntos extra: tener experiencia en con lenguajes nativos IOS o Android. 
+* Abierto a aprender nuevos lenguajes como Flutter u otras tecnologías híbridas. 
+* Muy valorable tener experiencia en Flutter. 
 
 ## Soft skills:
 
 * Candidato cómodo y motivado con la filosofía startup, donde asumirá responsabilidad  en muy poco tiempo. 
 * Proactividad y liderazgo. Persona inquieta y curiosa, interesada en aprender nuevos len guajes y aportar nuevas ideas al equipo. 
-* Ganas de crecer, hasta el punto de por llegar a ser el líder técnico de la empresa. 
+* Ganas de crecer, hasta el punto de por llegar a ser el líder técnico de la empresa 
 
 ![Coworking One Carrots Lab](https://github.com/getmanfred/offers/blob/master/images/One_cowork.jpg)
 
@@ -30,4 +32,8 @@ Carrots Lab es una start up con sede en Barcelona centrada en el desarrollo y pr
 * Oferta salarial: 25.000 – 35.000€ 
 * Oficinas en Barcelona ([OneCoWork Port Vell](https://www.onecowork.com/en/locations/marina-port-vell)) con vistas al mar, ambiente internacional, gimnasio y a 1 minuto de la playa de la Barceloneta. 
 * Modalidad de trabajo flexible. 
-* Bebidas gratuitas, acceso a eventos privados y descuentos promocionales. Cualquier interesado, enviar **CV actualizado** al siguiente correo:  **[ariviere@carrotslab.com](mailto:ariviere@carrotslab.com)**
+* Bebidas gratuitas, acceso a eventos privados y descuentos promocionales. 
+
+## Contacto
+
+Cualquier interesado, enviar **CV actualizado** al siguiente correo:  **[ariviere@carrotslab.com](mailto:ariviere@carrotslab.com)**
