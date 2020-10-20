@@ -13,7 +13,7 @@ Carrots Lab es una start up con sede en Barcelona centrada en el desarrollo y pr
 
 ## Perfil buscado:
 
-* Experiencia mínima de 1-2 años en Backend 
+* Experiencia mínima de 1-2 años en Backend.
 * Experiencia trabajando con PHP para los servidores de la app. También valorable Node  JS, Java. 
 * Valorable experiencia en React Native ya que colaborará con otros programadores que  emplearan este lenguaje. 
 * Puntos extra: tener experiencia en con lenguajes nativos IOS o Android. 
