@@ -6,7 +6,7 @@ Carrots Lab es una start up con sede en Barcelona centrada en el desarrollo y pr
 
 ## Descripción de la oferta: 
 
-* Ser parte del hub de desarrollo constante de nuevas aplicaciones propias en IOS y An droid: estimamos una velocidad de desarrollo de app por mes. 
+* Ser parte del hub de desarrollo constante de nuevas aplicaciones propias en IOS y Android: estimamos una velocidad de desarrollo de app por mes. 
 * Mantenimiento de aplicaciones en funcionamiento. 
 * Implementar mejoras a las aplicaciones ya existentes. 
 * Participar en el proceso de selección de nuevos perfiles técnicos. 
