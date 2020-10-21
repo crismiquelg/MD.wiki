@@ -27,9 +27,8 @@ Carrots Lab es una start up con sede en Barcelona centrada en el desarrollo y pr
 ## Qué ofrecemos :  
 * Oferta salarial: 20.000 – 30.000€ 
 * Modalidad de trabajo hibrida, remoto o presencial.  
-* Oficinas en Barcelona ([OneCoWork Port Vell](https://www.onecowork.com/en/locations/marina-port-vell)) con vistas al mar, ambiente internacional, gimnasio y a 2 minutos de la playa de la Barceloneta. 
-* Gimnasio
-* Modalidad de trabajo flexible. 
+* Oficinas en Barcelona ([OneCoWork Port Vell](https://www.onecowork.com/en/locations/marina-port-vell)) con vistas al mar, ambiente internacional y a 2 minutos de la playa de la Barceloneta. 
+* Gimnasio.
 * Bebidas gratuitas, acceso a eventos privados y descuentos promocionales. 
 
 ## Contacto
